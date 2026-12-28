@@ -1,0 +1,51 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dqvision"
+version = "0.1.0"
+description = "A lightweight Python toolkit for computer vision dataset quality assessment."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+authors = [
+    {name = "DQVision Development Team"}
+]
+
+keywords = [
+    "computer-vision",
+    "dataset-quality",
+    "image-analysis",
+    "dataset-assessment",
+    "image-integrity",
+    "duplicate-detection",
+    "outlier-detection"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent"
+]
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "Pillow",
+    "matplotlib",
+    "seaborn",
+    "scipy",
+    "scikit-learn",
+    "tqdm",
+    "imagehash",
+    "reportlab"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dqvision*"]
