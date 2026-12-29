@@ -14,11 +14,23 @@
 
 
 
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
-[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen.svg)](https://github.com/chandrabhuma/DQVision/releases)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-CPU%20%7C%20GPU-lightgrey.svg)]()
-[![GitHub](https://img.shields.io/badge/GitHub-DQVision-black?logo=github)](https://github.com/chandrabhuma/DQVision)
+<p align="center">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3.9%2B-blue.svg">
+  </a>
+  <a href="https://github.com/chandrabhuma/DQVision/releases">
+    <img src="https://img.shields.io/badge/Version-0.1.0-brightgreen.svg">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg">
+  </a>
+  <a href="https://github.com/chandrabhuma/DQVision">
+    <img src="https://img.shields.io/badge/CPU-Friendly-success.svg">
+  </a>
+  <a href="https://github.com/chandrabhuma/DQVision">
+    <img src="https://img.shields.io/badge/GitHub-DQVision-black?logo=github">
+  </a>
+</p>
 
 ---
 <p align="center">
