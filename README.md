@@ -20,84 +20,71 @@
 [![Platform](https://img.shields.io/badge/Platform-CPU%20%7C%20GPU-lightgrey.svg)]()
 [![GitHub](https://img.shields.io/badge/GitHub-DQVision-black?logo=github)](https://github.com/chandrabhuma/DQVision)
 
-**DQVision** is an open-source Python toolbox designed to systematically assess the quality, diversity, integrity, redundancy, and statistical characteristics of image datasets used in computer vision research.
-
-Before training a deep learning model, it is important to understand the dataset itself. Class imbalance, redundant images, corrupted files, limited diversity, and unusual image characteristics can influence model development and evaluation.
-
-DQVision addresses these concerns through six integrated assessment modules and an automated analysis pipeline that generates detailed CSV reports, publication-quality visualizations, and a consolidated PDF report.
-
 ---
+<p align="center">
+  <img src="https://github.com/chandrabhuma/UQBench/blob/main/bec_logo.jpg"
+       alt="College Logo"
+       width="130">
+</p>
+<p align="center">
+  <strong>Developed by</strong><br>
+  <strong>Dr. B. Chandra Mohan</strong><br>
+  Professor, Department of Electronics and Communication Engineering<br>
+  Bapatla Engineering College, Bapatla-522102
+</p>
 
-## ✨ Key Features
+## 🔬 About DQVision
 
-DQVision provides six complementary dataset assessment modules.
+**DQVision** is an open-source Python toolbox for systematic assessment of image datasets used in computer vision research.
 
-### 1. 📊 Dataset Statistics
-Understand the structural characteristics of your dataset.
+It provides six complementary modules to examine dataset composition, image characteristics, pixel-level diversity, redundancy, file integrity, and statistical outliers. An integrated pipeline combines these assessments into a unified workflow, generating detailed CSV reports, visualizations, and a comprehensive PDF report.
 
-- Total number of images
-- Number of classes
-- Class-wise image distribution
-- Class imbalance analysis
-- Normalized class entropy
-- Gini-based class distribution analysis
-- Effective number of classes
+### 🧩 Six Integrated Assessment Modules
 
-### 2. 🖼️ Image Properties Assessment
-Examine the technical characteristics of individual images.
+| Module | Assessment Focus |
+|:---|:---|
+| 📊 **Dataset Statistics** | Class distribution, imbalance, entropy, and dataset composition |
+| 🖼️ **Image Properties** | Dimensions, resolution, aspect ratio, file size, and pixel statistics |
+| 🎨 **Pixel Diversity** | Intensity distributions, entropy, and intra-/inter-class diversity |
+| 🔁 **Redundancy Analysis** | Exact duplicates, near-duplicates, and perceptual similarity |
+| 🛡️ **Dataset Integrity** | Corrupted files, invalid dimensions, and format inconsistencies |
+| 📈 **Outlier Detection** | Unusual image characteristics using IQR and Robust Z-score methods |
 
-- Image width and height
-- Image resolution
-- Aspect ratio
-- File size
-- Color mode
-- Pixel intensity statistics
-- Mean, standard deviation, minimum and maximum pixel values
+### ⚙️ Automated Assessment Pipeline
 
-### 3. 🎨 Pixel Diversity Analysis
-Evaluate image intensity distributions and statistical diversity.
+DQVision integrates all six modules into a single automated workflow.
 
-- Grayscale intensity histograms
-- Histogram entropy
-- Intra-class diversity
-- Inter-class diversity
-- Jensen–Shannon distance-based comparison
-- Pairwise image diversity analysis
+| 📁 CSV Reports | 📊 Visualizations | 📑 PDF Report |
+|:---:|:---:|:---:|
+| Detailed numerical results | Graphical assessment summaries | Consolidated dataset quality report |
 
-### 4. 🔁 Redundancy Analysis
-Identify repeated and visually similar images.
+### ⭐ Key Highlights
 
-- Exact duplicate detection
-- Near-duplicate detection
-- Perceptual hashing (pHash)
-- Hamming distance-based similarity
-- Class-wise redundancy statistics
-- Cross-class duplicate candidate identification
+- **Single-call execution:** Run all six assessments through one Python command.
+- **Model-independent assessment:** No pretrained deep learning models required.
+- **CPU-friendly:** No dedicated GPU required.
+- **Modular architecture:** Assessment components can also be used independently.
+- **Research-oriented outputs:** Structured numerical results and comprehensive reports.
 
-### 5. 🛡️ Dataset Integrity Assessment
-Evaluate the technical validity of image files.
+**Assess first. Understand better. Train smarter.**
 
-- Corrupted image detection
-- Zero-byte file detection
-- Invalid image dimensions
-- Unexpected image formats
-- File extension mismatches
-- Duplicate filename identification
-- Class-wise integrity statistics
 
-### 6. 📈 Statistical Outlier Detection
-Identify images with unusual statistical characteristics.
 
-- Interquartile Range (IQR) method
-- Robust Z-score method
-- Image-level outlier identification
-- Metric-wise outlier analysis
-- Class-wise outlier statistics
 
-**Important:** Statistical outliers and near-duplicate candidates are indicators for further inspection, not automatic evidence of defective images.
 
----
+### ⚙️ Automated Assessment. Comprehensive Insights.
 
+An integrated assessment pipeline transforms dataset analysis into actionable research outputs:
+
+| 📁 CSV Reports | 📊 Visual Analytics | 📑 Consolidated PDF |
+|:---:|:---:|:---:|
+| Detailed numerical results | Publication-quality visualizations | Comprehensive assessment summary |
+
+### 💡 Our Philosophy
+
+**Assess first. Understand better. Train smarter.**
+
+DQVision aims to make dataset quality assessment an accessible and reproducible step in computer vision research.
 ## 🚀 Why DQVision?
 
 Traditional computer vision workflows often proceed directly from dataset loading to model training. However, dataset characteristics can significantly influence the reliability and interpretation of experimental results.
